@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dracura0371.github.io/atelier-on/sitemap.xml
