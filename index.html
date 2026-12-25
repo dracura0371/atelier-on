@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>아뜰리에 온</title>
-  <meta name="description" content="원주 혁신도시 반곡동 H타워 1층 미용실 아뜰리에 온(ATELIER ON). 오진석 대표원장 외 5인 디자이너의 1:1 맞춤 레이어드컷·숏단발·열펌·비건염색·케라스타즈 클리닉. 네이버 평점 4.97, 리뷰 1,756+." />
+  <meta name="description" content="원주 혁신도시 반곡동 H타워 1층 미용실 아뜰리에 온(ATELIER ON). 오진석 대표원장 외 5인 디자이너의 1:1 맞춤 레이어드컷·숏단발·열펌·비건염색·케라스타즈 클리닉. 네이버 평점 4.97, 리뷰 1,820+." />
   <meta name="keywords" content="원주 미용실, 원주 혁신도시 미용실, 반곡동 미용실, 아뜰리에 온, 아뜰리에온, ATELIER ON, 오진석 대표원장, 박준성 실장, 민정 수석디자이너, 정현 디자이너, 서영 디자이너, 원주 레이어드컷, 원주 숏단발, 케라스타즈 클리닉, 원주 비건염색" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="아뜰리에 온 (ATELIER ON) | 원주 혁신도시 대표 미용실" />
@@ -49,7 +49,7 @@
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.97",
-      "reviewCount": "1756"
+      "reviewCount": "1820"
     },
     "amenityFeature": [
       {"@type": "LocationFeatureSpecification", "name": "무료 주차 (H타워 지하 1~2층 · 공영주차장)", "value": true},
@@ -557,6 +557,197 @@
       line-height: 1.45;
     }
 
+
+    /* Reviews */
+    .review-summary {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 18px 20px;
+      border-radius: var(--radius);
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      margin-bottom: 18px;
+    }
+
+    .review-score {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .review-score strong {
+      font-size: 30px;
+      line-height: 1;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .review-score span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .keyword-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .keyword-chip {
+      font-size: 12.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .keyword-chip b {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .keyword-note {
+      font-size: 11.5px;
+      color: var(--ink-subtle);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 760px) {
+      .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 20px;
+      border-radius: var(--radius);
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+    }
+
+    .review-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .review-designer {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .review-stars {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .review-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .review-tag {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      color: var(--ink-muted);
+    }
+
+    .review-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-subtle);
+    }
+
+    .more-wrap {
+      margin-top: 16px;
+    }
+
+    .more-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--bg-elev);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .more-btn:active {
+      transform: scale(0.99);
+    }
+
+    .price-discount {
+      margin-top: 14px;
+      padding: 20px;
+      border-radius: var(--radius);
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    .price-discount h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .price-discount h3 + ul {
+      margin-bottom: 16px;
+    }
+
+    .price-discount ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .price-discount li + li {
+      margin-top: 4px;
+    }
+
+    .price-discount b {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
     /* Menu Tabs */
     .menu-tabs {
       display: flex;
@@ -988,6 +1179,7 @@
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="#story">소개</a>
         <a href="#styles">스타일</a>
+        <a href="#reviews">리뷰</a>
         <a href="#menu">가격표</a>
         <a href="#team">디자이너</a>
         <a href="#location">오시는 길</a>
@@ -1008,13 +1200,13 @@
           </p>
           <div class="hero-stats">
             <div class="stat-pill"><b>★ 4.97</b> 네이버 플레이스</div>
-            <div class="stat-pill"><b>1,756+</b> 방문자 리뷰</div>
+            <div class="stat-pill"><b>1,820+</b> 방문자 리뷰</div>
             <div class="stat-pill"><b>무료주차</b> H타워 · 공영주차장</div>
           </div>
           <div class="benefit-banner">
-            <strong>NAVER 예약 혜택</strong>
-            · 네이버 예약 시(리뷰 작성 필수) 펌 &amp; 컬러 <b>20% 할인</b><br />
-            · 공기업 사원증 지참 시 컷 <b>20%</b> · 펌/컬러 <b>30% 할인</b> (12월 31일까지)
+            <strong>NAVER 예약 · 멤버십 혜택</strong>
+            · 회원가입 <b>10%</b> · 네이버 예약(리뷰 작성 필수) 펌 &amp; 컬러 <b>20% 할인</b><br />
+            · 멤버십 &amp; 공기업 사원증 지참 시 컷 <b>20%</b> · 펌/컬러 <b>30% 할인</b> (12월 31일까지)
           </div>
           <div class="hero-actions">
             <a href="https://map.naver.com/p/entry/place/2087317092" class="btn btn-primary">네이버 실시간 예약</a>
@@ -1074,133 +1266,615 @@
       </div>
 
       <div class="menu-tabs" role="tablist" aria-label="디자이너별 스타일 필터">
-        <button class="tab-btn style-filter active" type="button" data-designer="all">전체 (12)</button>
-        <button class="tab-btn style-filter" type="button" data-designer="원장">오진석 원장</button>
-        <button class="tab-btn style-filter" type="button" data-designer="박준성">박준성 실장</button>
-        <button class="tab-btn style-filter" type="button" data-designer="민정">민정 수석</button>
-        <button class="tab-btn style-filter" type="button" data-designer="정현">정현</button>
-        <button class="tab-btn style-filter" type="button" data-designer="서영">서영</button>
+        <button class="tab-btn style-filter active" type="button" data-designer="all">전체 (35)</button>
+        <button class="tab-btn style-filter" type="button" data-designer="원장">오진석 원장 (9)</button>
+        <button class="tab-btn style-filter" type="button" data-designer="박준성">박준성 실장 (7)</button>
+        <button class="tab-btn style-filter" type="button" data-designer="민정">민정 수석 (7)</button>
+        <button class="tab-btn style-filter" type="button" data-designer="정현">정현 (8)</button>
+        <button class="tab-btn style-filter" type="button" data-designer="서영">서영 (4)</button>
       </div>
 
       <div class="style-grid" id="styleGrid">
         <button class="style-item" type="button" data-designer="원장" onclick="openStyle(0)">
-          <div class="style-thumb"><img src="style-1.jpg" alt="[원장] 레드브라운 롱레이어드컷 S컬" /></div>
+          <div class="style-thumb"><img src="style-1.jpg" alt="[오진석 원장] [원장] 레드브라운 · 롱레이어드컷 S컬" loading="lazy" /></div>
           <div class="style-meta">
-            <h3>[원장] 레드브라운 · 롱레이어드 S컬</h3>
+            <h3>[원장] 레드브라운 · 롱레이어드컷 S컬</h3>
             <p>여성 롱 · 레이어드컷 · C/S컬펌</p>
           </div>
         </button>
         <button class="style-item" type="button" data-designer="원장" onclick="openStyle(1)">
-          <div class="style-thumb"><img src="style-2.jpg" alt="[원장] 코랄브라운 시스루뱅 레이어드컷" /></div>
+          <div class="style-thumb"><img src="style-2.jpg" alt="[오진석 원장] [원장] 코랄브라운 · 시스루뱅 레이어드컷" loading="lazy" /></div>
           <div class="style-meta">
-            <h3>[원장] 코랄브라운 · 시스루뱅 레이어드</h3>
+            <h3>[원장] 코랄브라운 · 시스루뱅 레이어드컷</h3>
             <p>여성 롱 · 오렌지브라운 · S컬펌</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(11)">
-          <div class="style-thumb"><img src="style-12.jpg" alt="[원장] 단발 보브컷 고잉그레이 숏단발" /></div>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(2)">
+          <div class="style-thumb"><img src="style-12.jpg" alt="[오진석 원장] [원장] 단발 · 보브컷 · 고잉그레이" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[원장] 단발 · 보브컷 · 고잉그레이</h3>
             <p>여성 단발 · 애쉬그레이 · 볼륨매직</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(2)">
-          <div class="style-thumb"><img src="style-3.jpg" alt="가벼운 레이어드 허쉬컷" /></div>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(3)">
+          <div class="style-thumb"><img src="style-3.jpg" alt="[오진석 원장] 가벼운 레이어드 · 허쉬컷" loading="lazy" /></div>
           <div class="style-meta">
             <h3>가벼운 레이어드 · 허쉬컷</h3>
             <p>여성 롱 · 가벼운 질감 · 율동감</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(3)">
-          <div class="style-thumb"><img src="style-4.jpg" alt="볼륨 보브 숏단발" /></div>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(4)">
+          <div class="style-thumb"><img src="style-4.jpg" alt="[오진석 원장] 볼륨감 살린 깔끔한 숏단발" loading="lazy" /></div>
           <div class="style-meta">
-            <h3>볼륨 보브 숏단발</h3>
+            <h3>볼륨감 살린 깔끔한 숏단발</h3>
             <p>여성 단발 · 뒷볼륨 · 손질 편한 컷</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(4)">
-          <div class="style-thumb"><img src="style-5.jpg" alt="[민정] 굵은 S컬펌" /></div>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(5)">
+          <div class="style-thumb"><img src="style-5.jpg" alt="[민정 수석] [민정] 굵은 S컬펌" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[민정] 굵은 S컬펌</h3>
             <p>여성 롱 · 풍성한 굵은 웨이브</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(5)">
-          <div class="style-thumb"><img src="style-6.jpg" alt="[민정] 태슬컷 매직" /></div>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(6)">
+          <div class="style-thumb"><img src="style-6.jpg" alt="[민정 수석] [민정] 태슬컷 · 매직" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[민정] 태슬컷 · 매직</h3>
             <p>여성 단발 · 일자 단발 · 차분한 결</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(8)">
-          <div class="style-thumb"><img src="style-9.jpg" alt="박준성 빈티지펌+클리닉" /></div>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(7)">
+          <div class="style-thumb"><img src="style-9.jpg" alt="[박준성 실장] [박준성] 빈티지펌 + 클리닉" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[박준성] 빈티지펌 + 클리닉</h3>
             <p>여성 미디움 · 히피펌(젤리펌) · S컬</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(9)">
-          <div class="style-thumb"><img src="style-10.jpg" alt="박준성 젤리펌+클리닉" /></div>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(8)">
+          <div class="style-thumb"><img src="style-10.jpg" alt="[박준성 실장] [박준성] 젤리펌 + 클리닉" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[박준성] 젤리펌 + 클리닉</h3>
             <p>여성 롱 · 러블리 히피·젤리펌</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(10)">
-          <div class="style-thumb"><img src="style-11.jpg" alt="[정현] 중단발 레이어드 & C컬펌" /></div>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(9)">
+          <div class="style-thumb"><img src="style-11.jpg" alt="[정현] [정현] 중단발 레이어드 &amp; C컬펌" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[정현] 중단발 레이어드 &amp; C컬펌</h3>
             <p>여성 미디움 · 매직셋팅 · 매트브라운</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(6)">
-          <div class="style-thumb"><img src="style-7.jpg" alt="[서영] 초코브라운 S컬펌" /></div>
+        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(10)">
+          <div class="style-thumb"><img src="style-7.jpg" alt="[서영] [서영] 초코브라운 · S컬펌" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[서영] 초코브라운 · S컬펌</h3>
             <p>여성 롱 · 그레이스펌 · 다크브라운</p>
           </div>
         </button>
-        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(7)">
-          <div class="style-thumb"><img src="style-8.jpg" alt="[서영] 쿨블랙 슬릭컷" /></div>
+        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(11)">
+          <div class="style-thumb"><img src="style-8.jpg" alt="[서영] [서영] 쿨블랙 · 슬릭컷" loading="lazy" /></div>
           <div class="style-meta">
             <h3>[서영] 쿨블랙 · 슬릭컷</h3>
             <p>여성 롱 · 매직스트레이트 · 블루블랙</p>
           </div>
         </button>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(12)">
+          <div class="style-thumb"><img src="style-13.jpg" alt="[오진석 원장] [원장] 태슬컷 · 볼륨매직 · 매트브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[원장] 태슬컷 · 볼륨매직 · 매트브라운</h3>
+            <p>여성 단발 · 태슬컷 · 볼륨매직</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(13)">
+          <div class="style-thumb"><img src="style-14.jpg" alt="[오진석 원장] [원장] 레이어드컷 · CS펌 · 초코브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[원장] 레이어드컷 · CS펌 · 초코브라운</h3>
+            <p>여성 롱 · 레이어드컷 · CS컬펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(14)">
+          <div class="style-thumb"><img src="style-15.jpg" alt="[오진석 원장] [원장] 레이어드컷 · C컬펌 · 모카브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[원장] 레이어드컷 · C컬펌 · 모카브라운</h3>
+            <p>여성 롱 · 레이어드컷 · C컬펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="원장" onclick="openStyle(15)">
+          <div class="style-thumb"><img src="style-16.jpg" alt="[오진석 원장] [원장] 초코브라운 · 레이어드컷 · C컬펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[원장] 초코브라운 · 레이어드컷 · C컬펌</h3>
+            <p>여성 롱 · 초코브라운 · 레이어드펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(16)">
+          <div class="style-thumb"><img src="style-17.jpg" alt="[민정 수석] [민정] 주니어 S컬펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[민정] 주니어 S컬펌</h3>
+            <p>여성 미디움 · 주니어 S컬펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(17)">
+          <div class="style-thumb"><img src="style-18.jpg" alt="[민정 수석] [민정] 중단발 레이어드컷" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[민정] 중단발 레이어드컷</h3>
+            <p>여성 미디움 · 중단발 레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(18)">
+          <div class="style-thumb"><img src="style-19.jpg" alt="[민정 수석] [민정] 원랭스컷 · 매트브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[민정] 원랭스컷 · 매트브라운</h3>
+            <p>여성 롱 · 원랭스 · 매트브라운</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(19)">
+          <div class="style-thumb"><img src="style-20.jpg" alt="[민정 수석] [민정] 중단발 레이어드컷 · 브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[민정] 중단발 레이어드컷 · 브라운</h3>
+            <p>여성 미디움 · 중단발 레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="민정" onclick="openStyle(20)">
+          <div class="style-thumb"><img src="style-21.jpg" alt="[민정 수석] [민정] 롱레이어드컷 · 매트브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[민정] 롱레이어드컷 · 매트브라운</h3>
+            <p>여성 롱 · 롱레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(21)">
+          <div class="style-thumb"><img src="style-22.jpg" alt="[서영] [서영] 매트브라운 · 레이어드컷" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[서영] 매트브라운 · 레이어드컷</h3>
+            <p>여성 롱 · 매트브라운 · 레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="서영" onclick="openStyle(22)">
+          <div class="style-thumb"><img src="style-23.jpg" alt="[서영] [서영] 블랙커런트 · 레이어드컷" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[서영] 블랙커런트 · 레이어드컷</h3>
+            <p>여성 롱 · 레드와인 · 레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(23)">
+          <div class="style-thumb"><img src="style-24.jpg" alt="[박준성 실장] [박준성] 젤리펌 + 클리닉 (미디움)" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[박준성] 젤리펌 + 클리닉 (미디움)</h3>
+            <p>여성 미디움 · 히피펌(젤리펌)</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(24)">
+          <div class="style-thumb"><img src="style-25.jpg" alt="[박준성 실장] [박준성] S컬펌 + 클리닉 + 레드오렌지" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[박준성] S컬펌 + 클리닉 + 레드오렌지</h3>
+            <p>여성 롱 · S컬펌 · 레드오렌지</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(25)">
+          <div class="style-thumb"><img src="style-26.jpg" alt="[박준성 실장] [박준성] S컬 + 골드브라운 + 클리닉" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[박준성] S컬 + 골드브라운 + 클리닉</h3>
+            <p>여성 롱 · S컬펌 · 골드브라운</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(26)">
+          <div class="style-thumb"><img src="style-27.jpg" alt="[박준성 실장] [박준성] 레이어드컷 + C컬 + 클리닉" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[박준성] 레이어드컷 + C컬 + 클리닉</h3>
+            <p>여성 롱 · 매직셋팅 · 블루블랙</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="박준성" onclick="openStyle(27)">
+          <div class="style-thumb"><img src="style-28.jpg" alt="[박준성 실장] [박준성] S컬 + 모발클리닉 + 다크레드브라운" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[박준성] S컬 + 모발클리닉 + 다크레드브라운</h3>
+            <p>여성 롱 · 디지털펌 · 다크레드브라운</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(28)">
+          <div class="style-thumb"><img src="style-29.jpg" alt="[정현] [정현] 시스루 쉐도우펌 &amp; 다운펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 시스루 쉐도우펌 &amp; 다운펌</h3>
+            <p>남성 미디움 · 쉐도우펌 · 다운펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(29)">
+          <div class="style-thumb"><img src="style-30.jpg" alt="[정현] [정현] 히피펌 &amp; 미디움레이어드컷" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 히피펌 &amp; 미디움레이어드컷</h3>
+            <p>여성 미디움 · 히피펌 · 레이어드컷</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(30)">
+          <div class="style-thumb"><img src="style-31.jpg" alt="[정현] [정현] 가일컷 · 다운펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 가일컷 · 다운펌</h3>
+            <p>남성 미디움 · 가일펌 · 다운펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(31)">
+          <div class="style-thumb"><img src="style-32.jpg" alt="[정현] [정현] 매트브라운 &amp; 미디움레이어드 · C컬펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 매트브라운 &amp; 미디움레이어드 · C컬펌</h3>
+            <p>여성 미디움 · C컬펌 · 매트브라운</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(32)">
+          <div class="style-thumb"><img src="style-33.jpg" alt="[정현] [정현] 애즈펌 &amp; 다운펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 애즈펌 &amp; 다운펌</h3>
+            <p>남성 미디움 · 애즈펌 · 다운펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(33)">
+          <div class="style-thumb"><img src="style-34.jpg" alt="[정현] [정현] 쉐도우펌 &amp; 다운펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 쉐도우펌 &amp; 다운펌</h3>
+            <p>남성 미디움 · 쉐도우펌 · 다운펌</p>
+          </div>
+        </button>
+        <button class="style-item" type="button" data-designer="정현" onclick="openStyle(34)">
+          <div class="style-thumb"><img src="style-35.jpg" alt="[정현] [정현] 단발레이어드 &amp; 빈티지펌" loading="lazy" /></div>
+          <div class="style-meta">
+            <h3>[정현] 단발레이어드 &amp; 빈티지펌</h3>
+            <p>여성 단발 · 히피펌 · S컬펌</p>
+          </div>
+        </button>
+      </div>
+      <div class="more-wrap" id="styleMoreWrap">
+        <button class="more-btn" type="button" id="styleMoreBtn">스타일 더 보기 (전체 35장 · 나머지 23장 보기)</button>
       </div>
       <div class="menu-note" style="margin-top:16px;">
         스마트플레이스 등록 시술: [원장] 레이어드컷·CS펌·초코브라운 / 하이레이어드컷·애쉬브라운 / 슬릭컷·태슬 · [박준성] S컬+레드오렌지·골드브라운·다크레드브라운+클리닉 · [민정] 중단발 레이어드컷 / 원랭스컷·매트브라운 / 밀크브라운 / 히피펌 · [정현] 시그니처 히피펌&amp;미디움레이어드 / 댄디컷·다운펌·쉐도우펌 · [서영] 매트브라운 / 블랙커런트 레이어드컷 · 케라스타즈 프리미에 크리닉·애쉬블루 등
       </div>
     </section>
 
+    <!-- Reviews -->
+    <section id="reviews">
+      <div class="section-head">
+        <span class="section-num">03 · NAVER REVIEWS</span>
+        <h2 class="section-title serif">고객님이 남겨 주신 방문자 리뷰</h2>
+        <p class="section-desc">네이버 플레이스에 등록된 실제 방문자 리뷰입니다. 별점 <b>4.97</b> · 방문자 리뷰 <b>1,820</b>개(2026.12.25 기준) 중 디자이너별 대표 리뷰를 모았습니다.</p>
+      </div>
+
+      <div class="review-summary">
+        <div class="review-score">
+          <strong>4.97</strong>
+          <span>네이버 플레이스 별점 · 리뷰 1,820개</span>
+        </div>
+        <div class="keyword-chips" aria-label="리뷰 키워드">
+          <span class="keyword-chip">원하는 스타일로 잘해줘요 <b>1,532</b></span><span class="keyword-chip">친절해요 <b>1,181</b></span><span class="keyword-chip">시술이 꼼꼼해요 <b>930</b></span><span class="keyword-chip">스타일 추천을 잘해줘요 <b>660</b></span><span class="keyword-chip">남자 머리를 잘해요 <b>442</b></span>
+          <span class="keyword-note">978명 참여 · 1,733회 응답</span>
+        </div>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="디자이너별 리뷰 필터">
+        <button class="tab-btn review-filter active" type="button" data-reviewer="all">전체 (31)</button>
+        <button class="tab-btn review-filter" type="button" data-reviewer="오진석">오진석 원장 (7)</button>
+        <button class="tab-btn review-filter" type="button" data-reviewer="박준성">박준성 실장 (6)</button>
+        <button class="tab-btn review-filter" type="button" data-reviewer="민정">민정 수석 (6)</button>
+        <button class="tab-btn review-filter" type="button" data-reviewer="정현">정현 (6)</button>
+        <button class="tab-btn review-filter" type="button" data-reviewer="서영">서영 (6)</button>
+      </div>
+
+      <div class="review-grid" id="reviewGrid">
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">크리스마스를 앞두고 머리를 하니 느낌이 다르네요~ 염색 끝나고 샴푸를 엄청 시원하게 해주셔서 개운했어요. 예쁘게 머리 드라이도 해주셔서 기분은 최고였어요👍</p>
+          <div class="review-tags"><span class="review-tag">고급스러워요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>우유사랑14</span><span>12.23.수</span><span>10번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">레이어드컷을 선호하는데 항상 실패했어요. 특히 옆볼륨이 그랬는데 너무 맘에 드는 곳을 찾았어요!! 이제 정착할 수 있겠어요! 컷만한 상태인데 파마한 것 같은 느낌 너무 맘에 들어요!</p>
+          <div class="review-tags"><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">트렌디해요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>알은브이디87</span><span>12.18.금</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">겨울이 다가오니 히피펌이 하고싶어서 방문했어요! 굵게할지 얇게할지 고민했는데, 저한테 더 어울리는 스타일로 상담해주시고 그거대로 진행했습니다! 너무 잘 나와서 대만족이고, 손상도 적고 케어도 잘 해주셨어요🫶🏻</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">친절해요</span></div>
+          <div class="review-meta"><span>psw837884</span><span>12.12.토</span><span>5번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">젤리펌 했는데 정말 마음에 쏙 들어요🥹♥️ 찾아간 사진도 없고 설명도 개떡같이 했지만 진짜 찰떡같이 해주셨습니다👍✨ 펌하는 내내 직원분들이 다 편안하고 즐겁게 대해주셔서 행복했어요♥️ 시설도 감성적이고 주차도 정말 편해요🚗 펌했는데 머리에서 파마약 냄새 없이 향기만 나요✨</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">클리닉 효과가 좋아요</span><span class="review-tag">친절해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>알랍춘장</span><span>12.12.토</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">웨딩촬영이 다가와 염색도 하고 머릿결이 많이 신경쓰여 받게 된 모발클리닉! 결과는 대성공적👍👍 원주 최초로 케라스타즈 제품이 입고되어 처음으로 클리닉을 받아보았는데, 덕분에 찰랑거리고 윤기나는 모발로 촬영해서 기분이 너무 좋았답니다!!! 시술 받는 동안에도 상세히 설명해주시고 꼼꼼하게 해주셔서 너무 편하고 좋았어요. 웨딩헤어는 아뜰리에온 강추!!!!!!!!!👍👍👍👍</p>
+          <div class="review-tags"><span class="review-tag">클리닉 효과가 좋아요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>dyf****</span><span>11.7.토</span><span>4번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">아이 펌 때문에 방문했는데 결과물이 정말 대만족입니다! 시술하는 내내 아이가 불편하지 않게 꼼꼼하고 세심하게 신경 써주셔서 편안하게 받을 수 있었어요. 부스스하지 않고 자연스러우면서도 탄력 있는 웨이브가 예쁘게 잘 나왔네요. 완성된 머리를 보고 아이가 너무 마음에 들어 하며 환하게 웃는 모습에 저까지 기분이 좋아졌습니다.</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">친절해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>ede****</span><span>12.13.일</span><span>4번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="오진석">
+          <div class="review-top">
+            <span class="review-designer">오진석 대표원장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">4개월 만에 미용실 간 거면 저한테는 오랜만에 간 거예요. 그동안 많이 자란 머리카락들 무거워서 컷트도 하고, 하고 싶었던 염색도 하는 그런 날. 무조건 오진석 원장님 있는 곳으로 가요. 사진 가져갈 때 안 어울리면 이유도 얘기해주고 나에게 어울릴 수 있는 쪽으로 잘 봐주십니다. 이번엔 밝은 색으로 바꿨어요! 가게 내부도 예쁘고 음악, 조명, 디자이너 선생님들 최고!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">과도한 권유가 없어요</span></div>
+          <div class="review-meta"><span>lov****</span><span>12.11.금</span><span>4번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">연말 밋밋한 머리를 어떻게 해야할까 엄청 고민하고 갔는데 친절히 상담해주시고 어울리는 스타일 잡아주셔서 너무 만족스럽습니다. 친절과 실력 모두 갖춘 단골~ 실장님 감사합니다 ^^ 다음날 일어나니 더 맘에 듭니다♡</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">유지력이 좋아요</span><span class="review-tag">자연스러워요</span><span class="review-tag">친절해요</span></div>
+          <div class="review-meta"><span>앨리215</span><span>12.23.수</span><span>6번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">늘 머리가 맘에 들었지만 오늘은 정말 딱 저에게 어울리는 머리를 찾게 되어서 너무 좋았어요! 오늘 머리가 이쁘게 되어 집에 안 가고 여기저기 들렀네요 ㅋㅋㅋ 저에게 어울리는 스타일을 찾게 된 것도 너무 좋지만, 매번 정성스럽고 친절하게 해주시는 모습도 정말 좋고 감사드립니다.</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>yg****</span><span>12.21.월</span><span>3번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">여기에만 와서 머리하는데 만족도가 너무 높아요!!! 늘 예쁘게 해줘서 고마워요. 염색도 커트도 파마도 너무 마음에 들어요. 원주 여자머리 최고에요 👍 원주 반곡동 아뜰리에 온 미용실 박준성 실장님 짱짱</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">상담이 자세해요</span></div>
+          <div class="review-meta"><span>ph****</span><span>12.17.목</span><span>6번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">주변 추천받고 다녀왔는데, 모질도 꼼꼼히 확인해주시고 상담도 엄청 자세하게 해주셔서 제가 원하는 스타일로 잘 해주셨어요! 매우 친절하고 결과물도 딱 원하는 대로 나왔습니다! 관리법까지 잘 알려주셔서 대만족했어요</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>미니미니990</span><span>12.13.일</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">오늘 처음으로 시스루 쉐도우를 해보았는데, 사진에는 잘 담기진 않았지만 생각했던 것보다 잘 어울리고 예쁘게 해주셨습니다!! 머리 손질법, 두피 관련해서도 자세히 설명해주셔서 감사합니다!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">관리 효과가 좋아요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">친절해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>설레임8885</span><span>12.16.수</span><span>5번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="박준성">
+          <div class="review-top">
+            <span class="review-designer">박준성 실장</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">이번에도 애즈펌과 다운펌을 했는데 정말 만족스럽습니다! 항상 친절하게 상담해 주시고, 원하는 스타일을 정확하게 파악해서 제가 생각했던 느낌 그대로 잘 만들어 주십니다. 자연스러운 컬과 깔끔한 옆머리까지 세심하게 신경 써 주셔서 매번 만족하고 갑니다.</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">남자 머리를 잘해요</span><span class="review-tag">친절해요</span><span class="review-tag">분위기가 편안해요</span></div>
+          <div class="review-meta"><span>박준혁7551</span><span>12.11.금</span><span>7번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">아묻따 믿고 항상 방문하는 곳이에요! 갈 때마다 원하는 스타일 잘 캐치해주셔서 끝나고 나오면 만족하며 다니고 있습니다 :) 과하게 시술 요구하시는 거 없이 깔끔하게 딱 필요한 것만 말씀해주시고 분위기도 너~무 편안해요! 남편도 원장님한테만 머리 받은 지 벌써 8년이네요. 앞으로도 쭈욱 아뜰리에온 정착할 예정입니다!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">분위기가 편안해요</span><span class="review-tag">주차하기 편해요</span><span class="review-tag">과도한 권유가 없어요</span></div>
+          <div class="review-meta"><span>뽀널스0</span><span>12.19.토</span><span>9번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">처음 방문한 곳인데 상담을 꼼꼼하게 해주세요. 다른 곳에서 펌 한 지 한 달 반 정도 지났는데 너무 마음에 안 들어서 손상이 되더라도 다시 할 생각으로 방문했어요. 상단은 폈으니 중간부터만 펌 하는 게 좋겠다고 하시고, 커트만으로도 원하는 스타일과 유사하게 나올 것 같다고 커트 보고 펌 진행 여부를 정하자고 말씀해주셨어요. 커트를 정말 잘 하시더라고요ㅠ 제가 원하는 스타일이 나왔어요. 원주 오고 약 10년 동안 미용실 유목민이었는데 이제 정착 시도해봐도 될 것 같아요. 정말 강추입니다!!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>bye****</span><span>12.24.목</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">민정 디자이너님께 뿌리매직 받고 왔어요! 케라스타즈 앰플 덕분인지 시술 후에도 머릿결이 부드럽고 손상도 적은 것 같아 너무 만족스러워요. 꼼꼼하고 세심하게 시술해 주셔서 감사해요. 역시 믿고 맡기는 민정 디자이너님! 다음에도 또 방문할게요.</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">좋은 제품을 사용해요</span></div>
+          <div class="review-meta"><span>Eun7870</span><span>12.11.금</span><span>21번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">단발 레이어드컷을 늘 마음에 쏙 들게 잘라주셔서 믿고 방문합니다! 아침마다 드라이나 손질하기가 너무 편해서 다른 스타일로 바꾸지 않고 같은 스타일로 벌써 여러 번 반복하고 있네요. 항상 꼼꼼하게 시술해 주셔서 감사합니다 :)</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">주차하기 편해요</span></div>
+          <div class="review-meta"><span>winterinja</span><span>12.9.수</span><span>5번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">시술 전 말씀드린 모양이 시술 후에 나와서 만족했어요. 중간중간 원하는 스타일을 체크하면서 해주셔서 편안했습니다. 처음에 방문했을 때 무조건 펌을 권하시지 않아서 좋았습니다. 다음에 또 머리하러 가겠습니다~~</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">분위기가 편안해요</span><span class="review-tag">주차하기 편해요</span></div>
+          <div class="review-meta"><span>쑥쑥맘8239</span><span>12.6.일</span><span>7번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="민정">
+          <div class="review-top">
+            <span class="review-designer">민정 수석디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">급하게 레이어드 컷 자르러 왔는데 선생님께서 알잘딱으로 잘 잘라주시고 예쁘게 해주셔서 오랜만에 기분 전환 잘 했습니다아!! 담번엔 레이어드 펌을 해야겠어요 감사합니다 🩷</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">분위기가 편안해요</span></div>
+          <div class="review-meta"><span>지원이744</span><span>12.4.금</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">항상 짧은 머리만 고집하다가 여기 다니면서 처음으로 머리를 길러봤습니다. 머리를 기르는 과정에서도 어색하지 않게 스타일을 잘 잡아주셔서 지금까지 기를 수 있었던 것 같아요. 제 머리에 어울리는 스타일을 정말 잘 만들어주시고, 방문할 때마다 만족스럽게 커트해 주셔서 늘 믿고 맡기고 있습니다. 새로운 스타일에 도전할 수 있게 해주셔서 감사합니다!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">남자 머리를 잘해요</span><span class="review-tag">맞춤 케어를 잘해줘요</span></div>
+          <div class="review-meta"><span>dla****</span><span>12.4.금</span><span>5번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">처음엔 우연히 방문한 곳인데, 그때 해주신 쉐도우펌이 너무 마음에 들어서 그 뒤로 쭉 다니고 있어요. 이번에 다시 했는데 역시 마음에 드네요. 자연스럽고 제가 딱 원하던 스타일입니다. 처음 펌 했을 때도 주변에서 다들 머리 잘했다고, 잘 어울린다고 했어요! 꾸준히 방문하는데 너무 친절하시고 관리법 등등 너무 친절하게 알려주셔서 감사하네요! 정현 선생님 강추입니다!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">남자 머리를 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>Zin59</span><span>12.13.일</span><span>3번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">새치 때문에 톤다운 염색하러 다녀왔어요! 7레벨로 은은하게 푸른빛 도는 컬러로 했는데 너무 예뻐요. 레벨 차트 보면서 꼼꼼하게 설명해 주시고, 착색 방지 크림이랑 두피 보호 스프레이까지 해주셨어요. 두피 따로 한 번 더 발라주시는 투터치라 새치 커버도 잘 됐고 샴푸도 시원했어요. 매장도 넓고 통창 뷰에 조명까지 예뻐서 편안하게 있다 왔어요.</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">손상이 적어요</span></div>
+          <div class="review-meta"><span>나비97</span><span>10.7.수</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">다운펌을 할 때마다 항상 만족스럽습니다! 원하는 스타일을 잘 파악해서 꼼꼼하게 시술해 주시고, 머리 손질 방법도 친절하게 알려주셔서 좋았습니다. 매장도 깔끔하고 분위기도 편안해서 기분 좋게 방문할 수 있었어요. 앞으로도 계속 방문하고 싶습니다. 감사합니다!</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>안은성</span><span>12.13.일</span><span>4번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">미용실 다녀오면 맨날 아내한테 혼나는데 아내의 한마디 &quot;여기만 가라, 사람이 돼서 왔네&quot;. 아들도 모자 안 쓰니까 방긋방긋 웃어주네요!! 그날만 괜찮은 게 아니라 다음에도 자연스럽게 굿! 아뜰리에 온 정현 디자이너님, 원하는 스타일 및 어울리는 스타일 찾아서 추천해 주시고 맞춰 주십니다.</p>
+          <div class="review-tags"><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>지우개425</span><span>10.14.수</span><span>2번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="정현">
+          <div class="review-top">
+            <span class="review-designer">정현 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">톤다운 하러 왔다가 힐링하고 갔다면 믿으시겠습니까..?🥹 정현 디자이너님 시술력과 스피드, 세심함까지 완벽한 육각형 디자이너🤎 염색이 1시간밖에 안 걸렸고, 색 추천까지 다 해주시고 샴푸 마사지는 또 극락임.. 아뜰리에온 몰랐던 시절로 돌아가고 싶지 않음. 재방문의사 200%입니다🤍🤍</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">고급스러워요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">친절해요</span></div>
+          <div class="review-meta"><span>잭과콩나물무침맛있어</span><span>10.22.목</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">저 완전 앞머리 유목민이라 제가 마음에 드는 앞머리 모양 못 찾았었는데 서영쌤 만나고 드디어 찾았어요!! 그루프 안 쓰고 말리기만 했는데도 자연스럽게 넘어가는 게 똥손인 저에게 딱 필요한 머리였어요. 붙임머리를 해서 스타일링이 어려운데도 머리 스타일링까지 넘 완벽하게 해주셔서 너무너무 감사드려요🫰🏻 이쁜 머리 감사합니다✨</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">분위기가 편안해요</span></div>
+          <div class="review-meta"><span>mil****</span><span>12.13.일</span><span>4번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">쌤이랑 대화하면서 시간 가는 줄 모르면서 머리 받았어용. 너무 친절하고 꼼꼼하게 설명도 해주시고, 어울리는 머리 추천 받고 인생 첫 염색이었는데 너무 이뻤어요 ㅠㅠ 다음에 또 올게용 감사합니다 💕💕💕</p>
+          <div class="review-tags"><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">상담이 자세해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>see****</span><span>12.20.일</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">지난번 방문에 이어 2번째 방문인데 뿌리 염색 하고 크리닉 받았는데 너무 꼼꼼하게 잘 해주고 대화도 편안한 게 참 좋았어요~ 서영쌤이 스타일에 대한 조언도 좋았고, 일을 즐기는 모습도 보기 좋았네요. 엄청 오래동안 미용실 유목민이었는데 단골집 찾은 느낌입니다. 조만간 머리 하고 갈게요~ 이곳 완전 강추합니다~~~~♡</p>
+          <div class="review-tags"><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">분위기가 편안해요</span><span class="review-tag">손상이 적어요</span><span class="review-tag">주차하기 편해요</span></div>
+          <div class="review-meta"><span>블랙로즈92</span><span>12.12.토</span><span>2번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">주말 커트를 예약하려고 보니 기존에 담당해 주시던 실장님과 일정이 맞지 않아 다른 디자이너님을 찾던 중, 마침 커트 이벤트도 진행하고 있어 서영 디자이너님께 예약했습니다. 꼼꼼하고 정성스럽게 커트해 주시는 모습이 인상적이었고, 덕분에 기분 좋게 머리하고 갑니다. 다음에 또 올게요~</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">남자 머리를 잘해줘요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>윤쫑스</span><span>12.5.토</span><span>8번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">머리 깔끔하고 세심하게 잘 다듬어 주십니다! 커트뿐만 아니라 두피 상태도 꼼꼼하게 살펴봐 주시고, 관리 방법까지 친절하게 설명해 주셔서 좋았습니다. 전문성과 세심한 배려가 느껴지는 곳이네요. 앞으로도 아뜰리에온에 꾸준히 방문할 것 같습니다. 추천합니다! 😊</p>
+          <div class="review-tags"><span class="review-tag">원하는 스타일로 잘해줘요</span><span class="review-tag">맞춤 케어를 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">시술이 꼼꼼해요</span><span class="review-tag">관리법을 잘 알려줘요</span></div>
+          <div class="review-meta"><span>mar****</span><span>12.23.수</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+        <article class="review-card" data-reviewer="서영">
+          <div class="review-top">
+            <span class="review-designer">서영 디자이너</span>
+            <span class="review-stars">★ 5.0</span>
+          </div>
+          <p class="review-text">매번 개떡같이 설명 드려도 알아서 예쁘게 해주셔서 감사합니다 ㅎㅎ 다음엔 매직 하러 가야겠어요! 어울리는 스타일 잘 찾아주셔서 좋아용. 미용 받는 내내 분위기도 편안해서 좋았습니다!</p>
+          <div class="review-tags"><span class="review-tag">스타일 추천을 잘해줘요</span><span class="review-tag">친절해요</span><span class="review-tag">분위기가 편안해요</span><span class="review-tag">관리법을 잘 알려줘요</span><span class="review-tag">시술이 꼼꼼해요</span></div>
+          <div class="review-meta"><span>sls****</span><span>12.23.수</span><span>1번째 방문</span><span>네이버 방문자 리뷰</span></div>
+        </article>
+      </div>
+      <div class="more-wrap" id="reviewMoreWrap">
+        <button class="more-btn" type="button" id="reviewMoreBtn">리뷰 더 보기 (전체 31건 · 나머지 25건 보기)</button>
+      </div>
+      <div class="menu-note" style="margin-top:16px;">
+        * 리뷰 작성자 닉네임은 네이버 플레이스 표시 그대로이며, 자세한 리뷰 전체는 <a href="https://map.naver.com/p/entry/place/2087317092" style="text-decoration:underline;">네이버 플레이스</a>에서 확인하실 수 있습니다.
+      </div>
+    </section>
+
     <!-- Menu -->
     <section id="menu">
       <div class="section-head">
-        <span class="section-num">03 · PRICE GUIDE</span>
+        <span class="section-num">04 · PRICE GUIDE</span>
         <h2 class="section-title serif">시술 및 가격 안내</h2>
         <p class="section-desc">네이버 스마트플레이스에 등록된 시술별 기본 가격 기준입니다.</p>
       </div>
 
-      <div class="menu-tabs" role="tablist">
+      <div class="menu-tabs" role="tablist" aria-label="시술 가격 카테고리">
         <button class="tab-btn active" type="button" data-tab="cut">컷</button>
-        <button class="tab-btn" type="button" data-tab="perm">일반펌</button>
-        <button class="tab-btn" type="button" data-tab="heat">열펌</button>
-        <button class="tab-btn" type="button" data-tab="color">염색</button>
+        <button class="tab-btn" type="button" data-tab="perm">펌</button>
+        <button class="tab-btn" type="button" data-tab="color">컬러·염색</button>
         <button class="tab-btn" type="button" data-tab="clinic">클리닉</button>
+        <button class="tab-btn" type="button" data-tab="dry">드라이·샴푸</button>
+        <button class="tab-btn" type="button" data-tab="pkg">패키지·프로모션</button>
       </div>
 
       <div class="menu-panel active" id="tab-cut">
         <div class="menu-row">
-          <div><strong>여성 컷 <span class="badge-rep">대표</span></strong><span>얼굴형·모질 맞춤 레이어드컷, 단발, 숏컷</span></div>
+          <div><strong>여성 컷 <span class="badge-rep">대표</span></strong><span>얼굴형·모질 맞춤 레이어드컷, 단발, 숏컷 · 멤버십&amp;공기업 사원증 20% 할인</span></div>
           <div class="menu-price">25,000원</div>
         </div>
         <div class="menu-row">
-          <div><strong>남성 컷 <span class="badge-rep">대표</span></strong><span>댄디컷, 리프컷, 깔끔한 남성 디자인 커트</span></div>
+          <div><strong>남성 컷 <span class="badge-rep">대표</span></strong><span>댄디컷, 리프컷, 깔끔한 남성 디자인 커트 · 멤버십&amp;공기업 사원증 20% 할인</span></div>
           <div class="menu-price">23,000원</div>
         </div>
         <div class="menu-row">
-          <div><strong>주니어 컷</strong><span>학생·주니어 맞춤 커트</span></div>
-          <div class="menu-price">20,000원</div>
+          <div><strong>주니어 컷</strong><span>학생·주니어 맞춤 커트 · 멤버십&amp;공기업 사원증 20% 할인</span></div>
+          <div class="menu-price">22,000원</div>
         </div>
         <div class="menu-row">
           <div><strong>(원장) 여성 컷</strong><span>오진석 대표원장 1:1 시그니처 커트</span></div>
@@ -1214,59 +1888,195 @@
           <div><strong>(원장) 주니어 컷</strong><span>오진석 대표원장 주니어 커트</span></div>
           <div class="menu-price">25,000원</div>
         </div>
+        <div class="menu-row">
+          <div><strong>앞머리컷</strong><span>예약 불가 · 매장 방문 시 가능</span></div>
+          <div class="menu-price">5,000원</div>
+        </div>
       </div>
 
       <div class="menu-panel" id="tab-perm">
         <div class="menu-row">
-          <div><strong>남성 다운 펌</strong><span>뜨는 옆머리·뒷머리를 자연스럽게 눌러 주는 맞춤 다운펌</span></div>
-          <div class="menu-price">20,000원</div>
+          <div><strong>남성컷 + 다운펌</strong><span>다운펌 부위 추가 시 +10,000원</span></div>
+          <div class="menu-price">43,000원</div>
         </div>
         <div class="menu-row">
-          <div><strong>여성 일반 펌</strong><span>모질·디자인 상담 후 맞춤 진행</span></div>
-          <div class="menu-price">상담</div>
+          <div><strong>남성펌</strong><span>7만~12만 · 일반펌, 스핀스왈로, 볼륨매직, 아이롱펌, 가르마펌, 리젠트펌, 셀럽펌, 시스루펌, 애즈펌, 쉐도우펌 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">70,000원~</div>
         </div>
         <div class="menu-row">
-          <div><strong>남성 일반 펌</strong><span>쉐도우펌, 애즈펌, 스핀스왈로우 등</span></div>
-          <div class="menu-price">상담</div>
+          <div><strong>여성 일반펌</strong><span>7만~13만 · 웨트펌, 볼륨펌, 어머님펌, 보브펌 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">70,000원~</div>
         </div>
-      </div>
-
-      <div class="menu-panel" id="tab-heat">
         <div class="menu-row">
-          <div><strong>셋팅 · 디지털 · 볼륨매직 <span class="badge-rep">대표</span></strong><span>자연스러운 S컬/C컬 웨이브, 히피·젤리펌, 차분한 볼륨매직</span></div>
-          <div class="menu-price">상담</div>
+          <div><strong>여성 열펌</strong><span>10만~16만 · 디지털펌, 셋팅펌, 매직셋팅, 볼륨매직, C컬펌, S컬펌, CS컬펌, 젤리펌, 무연화펌, 히피펌, 구름펌, 빌드펌 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">100,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>매직셋팅</strong><span>18만~24만 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">180,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>뿌리매직</strong><span>10만~ · 자라난 신생모 부분매직 · 기장·손상도에 따라 변동 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">100,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>뿌리볼륨펌</strong><span>4만~8만 · 애즈펌, 아이롱펌, 시닝펌</span></div>
+          <div class="menu-price">40,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>프런트펌</strong><span>2만~ · 사이드뱅 추가 시 추가금</span></div>
+          <div class="menu-price">20,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[장원영 앞머리펌] Mini펌</strong><span>페이스라인 잔머리 펌</span></div>
+          <div class="menu-price">50,000원</div>
         </div>
       </div>
 
       <div class="menu-panel" id="tab-color">
         <div class="menu-row">
-          <div><strong>비건 뿌리염색 <span class="badge-rep">대표</span></strong><span>두피 자극을 줄인 비건 포뮬러 뿌리 톤 매칭</span></div>
-          <div class="menu-price">50,000원</div>
+          <div><strong>여성 컬러</strong><span>7만~18만 · 기본염색, 솜브레, 옴브레, 하이라이트, 발레아쥬, 블랙빼기, 탈색 · 비건프라임커버·비건 아트바이브 염모제 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">70,000원~</div>
         </div>
         <div class="menu-row">
-          <div><strong>전체 · 퍼스널 컬러 염색</strong><span>레드브라운, 코랄브라운, 애쉬브라운, 매트브라운, 블랙빼기</span></div>
-          <div class="menu-price">상담</div>
+          <div><strong>남성 컬러</strong><span>7만~10만 · 기본염색, 솜브레, 옴브레, 하이라이트, 발레아쥬, 블랙빼기, 탈색 · 원장 시술 시 +10,000원</span></div>
+          <div class="menu-price">70,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>뿌리염색 (비건 뿌리염색)</strong><span>5만~8만 · 3cm 미만 50,000원 / 3cm 이상 70,000원 · 비건프라임커버·비건 아트바이브 염모제</span></div>
+          <div class="menu-price">50,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>아윤채 Bonding Care</strong><span>3만~9만 · 컬러 전용 크리닉 · 컷트 미포함·두피 보호제 포함</span></div>
+          <div class="menu-price">30,000원~</div>
         </div>
       </div>
 
       <div class="menu-panel" id="tab-clinic">
         <div class="menu-row">
-          <div><strong>케라스타즈 프리미엄 케어 <span class="badge-rep">대표</span></strong><span>손상모·건조모를 위한 프리미엄 살롱 두피·모발 집중 클리닉</span></div>
+          <div><strong>케라스타즈 프리미에 베이직 <span class="badge-rep">대표</span></strong><span>정가 160,000원 · 입점 이벤트 31% · 케라스타즈 1·2제 + 퓨지오도즈</span></div>
           <div class="menu-price">110,000원</div>
         </div>
         <div class="menu-row">
-          <div><strong>아윤채 모발 크리닉</strong><span>영양·보습 밸런스를 채워 주는 데일리 모발 케어</span></div>
-          <div class="menu-price">50,000원</div>
+          <div><strong>케라스타즈 프리미에 + 퓨지오도즈</strong><span>정가 200,000원 · 35% · 케라스타즈 1·2제 + 시카크림 + 퓨지오도즈</span></div>
+          <div class="menu-price">130,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>(모발) 아윤채 프로 리페어 프로그램</strong><span>3만~10만 · 버진 아윤채 RX3 + 아윤채 프로 RX</span></div>
+          <div class="menu-price">30,000원~</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>(두피) 아윤채 스켈프 프로그램</strong><span>3만~10만 · 스켈핑 앰플 + 스켈프 앰플</span></div>
+          <div class="menu-price">30,000원~</div>
         </div>
       </div>
 
-      <div class="menu-note">* 가격 정보는 시술별 기본 가격 기준이며, 모발 길이·손상도에 따라 상담 시 안내해 드립니다.</div>
+      <div class="menu-panel" id="tab-dry">
+        <div class="menu-row">
+          <div><strong>여성 드라이</strong><span>샴푸 시 +10,000원</span></div>
+          <div class="menu-price">30,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>남성 드라이</strong><span>샴푸 시 +10,000원 · 롤·아이롱·매직 프레스 드라이</span></div>
+          <div class="menu-price">20,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>샴푸</strong><span>기본 샴푸 + 기본 머리말림</span></div>
+          <div class="menu-price">15,000원</div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-pkg">
+        <div class="menu-row">
+          <div><strong>[정현] 다운펌은 정현쌤과 함께</strong><span>5% 69,350원 · 디자인컷 + 프리미엄 다운펌제 + 아윤채 리밸런싱 두피케어 또는 부분염색 택1 + 스타일링</span></div>
+          <div class="menu-price">73,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[정현] 맨즈 더블더블 펌</strong><span>20% 72,000원 · 디자인컷 + 디자인펌 + 프리미엄 다운펌제 + 스타일링</span></div>
+          <div class="menu-price">90,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[정현] 엔젤링 매직</strong><span>20% 192,000원 · 디자인컷 + 아윤채 프로펌 + 아윤채 프로케어 + 스타일링</span></div>
+          <div class="menu-price">240,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[정현] 탱글볼륨 C 컬펌</strong><span>25% 217,500원 · 디자인컷 + 아윤채 프로펌 + 아윤채 프로 프리미엄 케어 + 스타일링</span></div>
+          <div class="menu-price">290,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[정현] 쁘띠 매직 풀케어</strong><span>26% 170,000원 · 아윤채 프로펌제 뿌리매직 + 아윤채 프로 프리미엄 풀케어 + 스타일링</span></div>
+          <div class="menu-price">230,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[민정] 윤기 젤리펌</strong><span>25% 157,500원</span></div>
+          <div class="menu-price">210,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[민정] 분위기 레이어드펌</strong><span>25% 217,500원</span></div>
+          <div class="menu-price">290,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[박준성] 맞춤 디자인펌 + 다운펌</strong><span>23% 100,000원 · 시그니처</span></div>
+          <div class="menu-price">130,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[박준성] 클리닉 열펌 (S컬, C컬)</strong><span>25% 157,000원 · 프로모션</span></div>
+          <div class="menu-price">210,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[박준성] 빛나는 머릿결 물광 매직</strong><span>35% 142,500원 · 프로모션</span></div>
+          <div class="menu-price">220,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[박준성] 아이롱펌 + 다운펌</strong><span>25% 172,500원 · 기간 프로모션</span></div>
+          <div class="menu-price">230,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[서영] 맨즈 디자인 다운펌</strong><span>6% 40,000원 · 쿠폰 사용 시 38,400원</span></div>
+          <div class="menu-price">43,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[서영] 전체 염색 패키지</strong><span>23% 77,000원 · S 77,000 / M 100,100 / L 123,200 / XL 146,300 / XXL 161,700</span></div>
+          <div class="menu-price">100,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[서영] 더블 염색 패키지</strong><span>23% 138,600원 · S 138,600 / M 184,800 / L 231,000 / XL 284,900</span></div>
+          <div class="menu-price">180,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[서영] 탈색/블랙빼기 + 케라스타즈 프리미엄 케어</strong><span>25% 82,500원 · S 82,500 / M 105,000 / L 127,500 / XL 157,500</span></div>
+          <div class="menu-price">110,000원</div>
+        </div>
+        <div class="menu-row">
+          <div><strong>[서영] 뿌리 염색/탈색 패키지</strong><span>23% 61,600원</span></div>
+          <div class="menu-price">80,000원</div>
+        </div>
+      </div>
+
+      <div class="price-discount">
+        <h3>할인 · 멤버십 안내</h3>
+        <ul>
+          <li><b>회원가입</b> 10% 할인 · <b>네이버 예약(리뷰 필수)</b> 20% 할인 · <b>멤버십 &amp; 공기업 사원증</b> 30% 할인 (펌·컬러) / 컷 20% 할인</li>
+          <li>공기업 사원증 할인은 <b>12월 31일까지</b> 진행합니다. (사원증 지참 시)</li>
+          <li>원장 시술 시 일반펌·열펌·컬러 등 <b>+10,000원</b> 추가됩니다.</li>
+          <li>모발 기장 추가는 없으며, 모발 손상도·길이에 따라 금액이 달라질 수 있습니다. (컬러는 컷트 미포함·두피 보호제 포함)</li>
+        </ul>
+        <h3>패밀리권 (선결제 멤버십)</h3>
+        <ul>
+          <li><b>클래식 옴므</b> 250,000원 — 컷 25% · 펌 25%</li>
+          <li><b>클래식</b> 300,000원 — 추가 적립 30,000원 · 펌 30%</li>
+          <li><b>아뜰리에</b> 500,000원 — 추가 적립 50,000원 · 컷 20% · 펌 30%</li>
+          <li><b>프레스티지</b> 800,000원 — 추가 적립 80,000원 · 컷 20% · 펌 30%</li>
+        </ul>
+      </div>
+
+      <div class="menu-note">* 위 가격은 네이버 예약 메뉴와 스마트플레이스 가격표 기준 기본가입니다. 모발 길이·손상도에 따라 상담 시 안내해 드립니다.</div>
     </section>
 
     <!-- Designers -->
     <section id="team">
       <div class="section-head">
-        <span class="section-num">04 · DESIGNERS</span>
+        <span class="section-num">05 · DESIGNERS</span>
         <h2 class="section-title serif">아뜰리에 온 디자이너</h2>
         <p class="section-desc">매장 시스템과 연동된 네이버 실시간 예약으로 원하시는 디자이너를 바로 선택하실 수 있습니다.</p>
       </div>
@@ -1274,7 +2084,7 @@
         <article class="team-card">
           <div class="team-top">
             <span class="team-role">하이퍼포머 4.0 · 대표원장</span>
-            <span class="team-rating">★ 4.97 · 리뷰 843</span>
+            <span class="team-rating">★ 4.97 · 리뷰 866</span>
           </div>
           <h3 class="team-name">오진석 대표원장</h3>
           <p class="team-bio">월 평균 400명 이상 시술 · 신규/고정 재방율 전국 1%. 영국 비달사순 MASTER 코스 이수, 일본 블랑코헤어살롱 근무, 2024·2025 테크닉마스터 펌 전국 1위 및 2025·2026 컷 전국 1위 수상.</p>
@@ -1289,7 +2099,7 @@
         <article class="team-card">
           <div class="team-top">
             <span class="team-role">염색·펌 재방문 많은 실장</span>
-            <span class="team-rating">★ 4.97 · 리뷰 358</span>
+            <span class="team-rating">★ 4.97 · 리뷰 367</span>
           </div>
           <h3 class="team-name">박준성 실장</h3>
           <p class="team-bio">전) 이철헤어커커 실장 · 부천대/명지전문대 겸임 강사 역임. KERKER Popular Stylist 2024·2025 수상, 2013 KASF 도지사상. 히피·젤리펌, 볼륨매직, 쉐도우펌 전문.</p>
@@ -1304,7 +2114,7 @@
         <article class="team-card">
           <div class="team-top">
             <span class="team-role">레이어드컷·웨이브펌 맛집</span>
-            <span class="team-rating">★ 4.95 · 리뷰 248</span>
+            <span class="team-rating">★ 4.96 · 리뷰 259</span>
           </div>
           <h3 class="team-name">민정 수석디자이너</h3>
           <p class="team-bio">크게 달라지기보다 은은하게 분위기가 살아나고 일상에서 손질이 편한 스타일을 디자인합니다. Kerker 인기 스타일리스트 펌 부문 1등 &amp; 컷 부문 수상.</p>
@@ -1319,7 +2129,7 @@
         <article class="team-card">
           <div class="team-top">
             <span class="team-role">맨즈 디자인 · 컷/펌 재방문</span>
-            <span class="team-rating">★ 4.97 · 리뷰 139</span>
+            <span class="team-rating">★ 4.97 · 리뷰 140</span>
           </div>
           <h3 class="team-name">정현 디자이너</h3>
           <p class="team-bio">적극적인 소통으로 트렌디함과 편안함을 모두 살린 맞춤 스타일을 완성합니다. 아윤채 모발·두피 크리닉 및 펌 테크닉 마스터 과정 이수.</p>
@@ -1334,7 +2144,7 @@
         <article class="team-card">
           <div class="team-top">
             <span class="team-role">1:1 맞춤 퍼스널 컬러 / 헤어디렉터</span>
-            <span class="team-rating">★ 5.0 · 리뷰 15</span>
+            <span class="team-rating">★ 5.0 · 리뷰 20</span>
           </div>
           <h3 class="team-name">서영 디자이너</h3>
           <p class="team-bio">전문적인 1:1 상담으로 고객만의 시그니처를 찾아드립니다. 로레알 컬러 디플로마(Blue·Silver) 및 케라스타즈·아윤채 두피/모발 케어 디플로마 보유.</p>
@@ -1351,7 +2161,7 @@
     <!-- Amenities -->
     <section id="amenities">
       <div class="section-head">
-        <span class="section-num">05 · AMENITIES</span>
+        <span class="section-num">06 · AMENITIES</span>
         <h2 class="section-title serif">편의시설 및 이용 안내</h2>
       </div>
       <div class="amenity-list">
@@ -1367,7 +2177,7 @@
     <!-- FAQ -->
     <section id="faq">
       <div class="section-head">
-        <span class="section-num">06 · FAQ</span>
+        <span class="section-num">07 · FAQ</span>
         <h2 class="section-title serif">자주 묻는 질문</h2>
       </div>
       <div class="faq-list">
@@ -1395,7 +2205,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            네이버 예약 후 리뷰 작성 시 펌&amp;컬러 20% 할인 혜택이 있으며, 원주 혁신도시 공기업 사원증 지참 시 컷 20%·펌/컬러 30% 할인(12월 31일까지)을 적용해 드립니다. 지역화폐(카드·모바일), 제로페이, 네이버페이/페이스사인 모두 결제 가능합니다.
+            회원가입 시 10% 할인, 네이버 예약 후 리뷰 작성 시 펌&amp;컬러 20% 할인 혜택이 있으며, 원주 혁신도시 공기업 사원증 지참 시 컷 20%·펌/컬러 30% 할인(12월 31일까지)을 적용해 드립니다. 지역화폐(카드·모바일), 제로페이, 네이버페이/페이스사인 모두 결제 가능합니다.
           </div>
         </div>
         <div class="faq-item">
@@ -1482,75 +2292,213 @@
     const STYLES = [
       {
         img: 'style-1.jpg',
-        title: '[원장] 레드브라운 · 롱레이어드컷 S컬',
-        desc: '피부 톤을 화사하게 밝혀 주는 딥 레드브라운 컬러에 무겁지 않게 층을 낸 롱 레이어드 S컬 웨이브를 더했습니다. 말리기만 해도 자연스러운 컬과 윤기가 살아납니다.',
-        tags: ['#원주미용실', '#레이어드펌', '#레드브라운', '#긴머리웨이브']
+        title: "[원장] 레드브라운 · 롱레이어드컷 S컬",
+        desc: "피부 톤을 화사하게 밝혀 주는 딥 레드브라운 컬러에 무겁지 않게 층을 낸 롱 레이어드 S컬 웨이브를 더했습니다. 말리기만 해도 자연스러운 컬과 윤기가 살아납니다.",
+        tags: ["#원주미용실", "#레이어드펌", "#레드브라운", "#긴머리웨이브"],
       },
       {
         img: 'style-2.jpg',
-        title: '[원장] 코랄브라운 · 시스루뱅 레이어드컷',
-        desc: '이마가 살짝 비치는 가벼운 시스루뱅과 광대 라인을 감싸는 사이드뱅으로 얼굴형을 부드럽게 보완해 주는 스타일입니다. 맑고 따뜻한 코랄브라운 컬러가 생기 있는 인상을 만듭니다.',
-        tags: ['#시스루뱅', '#사이드뱅', '#코랄브라운', '#원주염색']
-      },
-      {
-        img: 'style-3.jpg',
-        title: '가벼운 레이어드 · 허쉬컷',
-        desc: '모량이 많아 무거워 보이기 쉬운 긴머리에 가벼운 질감과 자연스러운 층을 더해 뒷모습까지 율동감 있게 완성한 레이어드 스타일입니다.',
-        tags: ['#허쉬컷', '#긴머리레이어드', '#반곡동미용실', '#아뜰리에온']
-      },
-      {
-        img: 'style-4.jpg',
-        title: '볼륨감 살린 깔끔한 숏단발',
-        desc: '뒷볼륨이 자연스럽게 살아나고 귀 뒤로 넘겼을 때 옆선 실루엣이 깔끔하게 떨어지는 보브 숏단발입니다. 손질이 간편해 바쁜 아침에도 단정한 느낌을 오래 유지할 수 있습니다.',
-        tags: ['#원주숏단발', '#볼륨보브컷', '#단발맛집', '#혁신도시미용실']
-      },
-      {
-        img: 'style-5.jpg',
-        title: '[민정] 굵은 S컬펌',
-        desc: '여성 롱 기장에 자연스럽고 풍성한 굵은 S컬을 더해, 일상에서 가볍게 털어 말리기만 해도 우아한 실루엣이 살아나는 민정 수석디자이너의 대표 웨이브 스타일입니다.',
-        tags: ['#민정디자이너', '#굵은S컬펌', '#롱웨이브', '#원주열펌']
-      },
-      {
-        img: 'style-6.jpg',
-        title: '[민정] 태슬컷 · 매직',
-        desc: '깔끔하게 떨어지는 단발 라인에 매직으로 곱슬기를 차분하게 잡아 주어 윤기와 단정함이 돋보이는 태슬컷 스타일입니다.',
-        tags: ['#태슬컷', '#단발매직', '#원주단발', '#민정디자이너']
-      },
-      {
-        img: 'style-7.jpg',
-        title: '[서영] 초코브라운 · S컬펌',
-        desc: '깊고 고급스러운 초코브라운·다크브라운 컬러에 부드러운 그레이스 S컬펌을 조화시킨 스타일입니다. 모발이 건강하고 윤기 있어 보이는 효과가 큽니다.',
-        tags: ['#초코브라운', '#그레이스펌', '#S컬펌', '#서영디자이너']
-      },
-      {
-        img: 'style-8.jpg',
-        title: '[서영] 쿨블랙 · 슬릭컷',
-        desc: '매직 스트레이트와 맑은 블루블랙·쿨블랙 톤을 결합해 군더더기 없이 매끈하고 시크한 긴 생머리 라인을 완성한 슬릭컷입니다.',
-        tags: ['#쿨블랙', '#슬릭컷', '#블루블랙', '#매직스트레이트']
-      },
-      {
-        img: 'style-9.jpg',
-        title: '[박준성] 빈티지펌 + 클리닉',
-        desc: '여성 미디움 기장에 텍스처가 살아 있는 히피·빈티지 웨이브와 모발 클리닉을 함께 진행해 탄력 있고 가벼운 컬감을 유지합니다.',
-        tags: ['#박준성실장', '#빈티지펌', '#히피펌', '#원주젤리펌']
-      },
-      {
-        img: 'style-10.jpg',
-        title: '[박준성] 젤리펌 + 클리닉',
-        desc: '풍성한 볼륨과 러블리한 컬이 뿌리부터 자연스럽게 살아나는 긴머리 젤리펌입니다. 모발 손상을 최소화하는 클리닉 케어와 함께 시술합니다.',
-        tags: ['#젤리펌', '#러블리펌', '#원주히피펌', '#박준성실장']
-      },
-      {
-        img: 'style-11.jpg',
-        title: '[정현] 중단발 레이어드 & C컬펌',
-        desc: '거지존이라 불리는 어중간한 미디움 기장을 가장 세련되게 넘길 수 있도록 매직셋팅 C컬과 얼굴선 레이어드를 맞춘 스타일입니다.',
-        tags: ['#정현디자이너', '#중단발레이어드', '#C컬펌', '#매직셋팅']
+        title: "[원장] 코랄브라운 · 시스루뱅 레이어드컷",
+        desc: "이마가 살짝 비치는 가벼운 시스루뱅과 광대 라인을 감싸는 사이드뱅으로 얼굴형을 부드럽게 보완해 주는 스타일입니다. 맑고 따뜻한 코랄브라운 컬러가 생기 있는 인상을 만듭니다.",
+        tags: ["#시스루뱅", "#사이드뱅", "#코랄브라운", "#원주염색"],
       },
       {
         img: 'style-12.jpg',
-        title: '[원장] 단발 · 보브컷 · 고잉그레이 숏단발',
-        desc: '새치·백모를 자연스럽고 세련된 애쉬그레이 톤으로 살리면서 두상에 맞는 입체적인 보브 숏단발 볼륨을 완성한 오진석 대표원장 시그니처입니다.',
-        tags: ['#고잉그레이', '#애쉬그레이', '#보브컷', '#숏단발']
+        title: "[원장] 단발 · 보브컷 · 고잉그레이",
+        desc: "새치·백모를 자연스럽고 세련된 애쉬그레이 톤으로 살리면서 두상에 맞는 입체적인 보브 숏단발 볼륨을 완성한 오진석 대표원장 시그니처입니다.",
+        tags: ["#고잉그레이", "#애쉬그레이", "#보브컷", "#숏단발"],
+      },
+      {
+        img: 'style-3.jpg',
+        title: "가벼운 레이어드 · 허쉬컷",
+        desc: "모량이 많아 무거워 보이기 쉬운 긴머리에 가벼운 질감과 자연스러운 층을 더해 뒷모습까지 율동감 있게 완성한 레이어드 스타일입니다.",
+        tags: ["#허쉬컷", "#긴머리레이어드", "#반곡동미용실", "#아뜰리에온"],
+      },
+      {
+        img: 'style-4.jpg',
+        title: "볼륨감 살린 깔끔한 숏단발",
+        desc: "뒷볼륨이 자연스럽게 살아나고 귀 뒤로 넘겼을 때 옆선 실루엣이 깔끔하게 떨어지는 보브 숏단발입니다. 손질이 간편해 바쁜 아침에도 단정한 느낌을 오래 유지할 수 있습니다.",
+        tags: ["#원주숏단발", "#볼륨보브컷", "#단발맛집", "#혁신도시미용실"],
+      },
+      {
+        img: 'style-5.jpg',
+        title: "[민정] 굵은 S컬펌",
+        desc: "여성 롱 기장에 자연스럽고 풍성한 굵은 S컬을 더해, 일상에서 가볍게 털어 말리기만 해도 우아한 실루엣이 살아나는 민정 수석디자이너의 대표 웨이브 스타일입니다.",
+        tags: ["#민정디자이너", "#굵은S컬펌", "#롱웨이브", "#원주열펌"],
+      },
+      {
+        img: 'style-6.jpg',
+        title: "[민정] 태슬컷 · 매직",
+        desc: "깔끔하게 떨어지는 단발 라인에 매직으로 곱슬기를 차분하게 잡아 주어 윤기와 단정함이 돋보이는 태슬컷 스타일입니다.",
+        tags: ["#태슬컷", "#단발매직", "#원주단발", "#민정디자이너"],
+      },
+      {
+        img: 'style-9.jpg',
+        title: "[박준성] 빈티지펌 + 클리닉",
+        desc: "여성 미디움 기장에 텍스처가 살아 있는 히피·빈티지 웨이브와 모발 클리닉을 함께 진행해 탄력 있고 가벼운 컬감을 유지합니다.",
+        tags: ["#박준성실장", "#빈티지펌", "#히피펌", "#원주젤리펌"],
+      },
+      {
+        img: 'style-10.jpg',
+        title: "[박준성] 젤리펌 + 클리닉",
+        desc: "풍성한 볼륨과 러블리한 컬이 뿌리부터 자연스럽게 살아나는 긴머리 젤리펌입니다. 모발 손상을 최소화하는 클리닉 케어와 함께 시술합니다.",
+        tags: ["#젤리펌", "#러블리펌", "#원주히피펌", "#박준성실장"],
+      },
+      {
+        img: 'style-11.jpg',
+        title: "[정현] 중단발 레이어드 & C컬펌",
+        desc: "거지존이라 불리는 어중간한 미디움 기장을 가장 세련되게 넘길 수 있도록 매직셋팅 C컬과 얼굴선 레이어드를 맞춘 스타일입니다.",
+        tags: ["#정현디자이너", "#중단발레이어드", "#C컬펌", "#매직셋팅"],
+      },
+      {
+        img: 'style-7.jpg',
+        title: "[서영] 초코브라운 · S컬펌",
+        desc: "깊고 고급스러운 초코브라운·다크브라운 컬러에 부드러운 그레이스 S컬펌을 조화시킨 스타일입니다. 모발이 건강하고 윤기 있어 보이는 효과가 큽니다.",
+        tags: ["#초코브라운", "#그레이스펌", "#S컬펌", "#서영디자이너"],
+      },
+      {
+        img: 'style-8.jpg',
+        title: "[서영] 쿨블랙 · 슬릭컷",
+        desc: "매직 스트레이트와 맑은 블루블랙·쿨블랙 톤을 결합해 군더더기 없이 매끈하고 시크한 긴 생머리 라인을 완성한 슬릭컷입니다.",
+        tags: ["#쿨블랙", "#슬릭컷", "#블루블랙", "#매직스트레이트"],
+      },
+      {
+        img: 'style-13.jpg',
+        title: "[원장] 태슬컷 · 볼륨매직 · 매트브라운",
+        desc: "어깨선에 닿는 단발을 매트브라운 컬러와 볼륨매직으로 차분하게 정돈한 스타일입니다. 얼굴을 감싸는 라인으로 부드러운 인상을 만들고, 새치 커버까지 자연스럽게 마무리합니다.",
+        tags: ["#태슬컷", "#볼륨매직", "#매트브라운", "#원주단발"],
+      },
+      {
+        img: 'style-14.jpg',
+        title: "[원장] 레이어드컷 · CS펌 · 초코브라운",
+        desc: "레이어드컷으로 층을 낸 긴머리에 빌드펌(CS컬펌)으로 탄력 있는 C/S컬 웨이브를 더한 스타일입니다. 초코브라운 컬러가 무거운 머리를 한층 밝고 윤기 있게 살려 줍니다.",
+        tags: ["#레이어드컷", "#CS펌", "#초코브라운", "#원주레이어드펌"],
+      },
+      {
+        img: 'style-15.jpg',
+        title: "[원장] 레이어드컷 · C컬펌 · 모카브라운",
+        desc: "모카브라운 컬러에 셋팅펌 C컬을 맞춰 얼굴선을 부드럽게 감싸는 롱 레이어드 스타일입니다. 결이 고르게 정돈돼 단정하면서도 고급스러운 분위기가 살아납니다.",
+        tags: ["#모카브라운", "#C컬펌", "#레이어드컷", "#원주셋팅펌"],
+      },
+      {
+        img: 'style-16.jpg',
+        title: "[원장] 초코브라운 · 레이어드컷 · C컬펌",
+        desc: "초코브라운 컬러와 레이어드펌으로 결이 곱게 떨어지는 긴머리 스타일입니다. 끝선에 자연스러운 C컬을 넣어 손질하지 않아도 부드러운 실루엣이 유지됩니다.",
+        tags: ["#초코브라운", "#레이어드펌", "#C컬펌", "#원주미용실"],
+      },
+      {
+        img: 'style-17.jpg',
+        title: "[민정] 주니어 S컬펌",
+        desc: "어깨선 미디움 기장에 자연스러운 S컬을 넣어 가볍고 탄력 있는 웨이브를 만든 스타일입니다. 어린 고객도 부담 없이 손질할 수 있도록 부드러운 컬감으로 완성했습니다.",
+        tags: ["#주니어S컬펌", "#민정디자이너", "#미디움펌", "#원주미용실"],
+      },
+      {
+        img: 'style-18.jpg',
+        title: "[민정] 중단발 레이어드컷",
+        desc: "어깨부 근처 중단발에 얼굴선을 따라 레이어드를 넣어 부드럽게 떨어지는 스타일입니다. 모량을 가볍게 덜어 주면서 단정한 실루엣이 살아나 아침 손질이 편합니다.",
+        tags: ["#중단발레이어드", "#민정디자이너", "#원주중단발", "#레이어드컷"],
+      },
+      {
+        img: 'style-19.jpg',
+        title: "[민정] 원랭스컷 · 매트브라운",
+        desc: "한 줄로 반듯하게 떨어지는 원랭스 라인에 차분한 매트브라운 컬러를 더한 스타일입니다. 결이 매끈하게 정돈돼 깔끔하고 고급스러운 인상을 줍니다.",
+        tags: ["#원랭스컷", "#매트브라운", "#민정디자이너", "#원주염색"],
+      },
+      {
+        img: 'style-20.jpg',
+        title: "[민정] 중단발 레이어드컷 · 브라운",
+        desc: "부드러운 브라운 컬러의 중단발에 층을 살짝 넣어 끝선이 자연스럽게 움직이는 스타일입니다. 가볍고 편안한 느낌으로 일상에서 손질이 쉽습니다.",
+        tags: ["#중단발레이어드", "#민정디자이너", "#브라운", "#원주미용실"],
+      },
+      {
+        img: 'style-21.jpg',
+        title: "[민정] 롱레이어드컷 · 매트브라운",
+        desc: "긴머리를 매트브라운 컬러로 차분하게 물들이고 얼굴선에 맞춰 레이어드를 넣은 스타일입니다. 묵직하지 않게 떨어져 깔끔한 긴머리 라인이 돋보입니다.",
+        tags: ["#롱레이어드컷", "#매트브라운", "#민정디자이너", "#원주긴머리"],
+      },
+      {
+        img: 'style-22.jpg',
+        title: "[서영] 매트브라운 · 레이어드컷",
+        desc: "매트브라운 컬러에 매직스트레이트로 결을 정돈한 긴머리 레이어드 스타일입니다. 얼굴선을 따라 층을 정리해 단정하고 매끈한 실루엣이 살아납니다.",
+        tags: ["#매트브라운", "#레이어드컷", "#서영디자이너", "#원주염색"],
+      },
+      {
+        img: 'style-23.jpg',
+        title: "[서영] 블랙커런트 · 레이어드컷",
+        desc: "깊은 블랙커런트·레드와인 톤에 레이어드펌을 더해 윤기 있고 고급스러운 분위기를 살린 스타일입니다. 빛에 따라 은은하게 비치는 컬러가 매력적입니다.",
+        tags: ["#블랙커런트", "#레드와인", "#레이어드컷", "#서영디자이너"],
+      },
+      {
+        img: 'style-24.jpg',
+        title: "[박준성] 젤리펌 + 클리닉 (미디움)",
+        desc: "어깨선 미디움 기장에 히피·젤리펌으로 탄력 있는 컬을 살리고 클리닉으로 윤기를 더한 스타일입니다. 볼륨컷으로 가볍게 정리해 탱글한 웨이브가 오래 유지됩니다.",
+        tags: ["#젤리펌", "#히피펌", "#박준성실장", "#원주미용실"],
+      },
+      {
+        img: 'style-25.jpg',
+        title: "[박준성] S컬펌 + 클리닉 + 레드오렌지",
+        desc: "롱 기장에 디지털펌 S컬과 클리닉을 함께해 탄력 있는 웨이브를 만든 스타일입니다. 레드오렌지 컬러가 얼굴을 화사하게 밝혀 줍니다.",
+        tags: ["#S컬펌", "#레드오렌지", "#박준성실장", "#원주디지털펌"],
+      },
+      {
+        img: 'style-26.jpg',
+        title: "[박준성] S컬 + 골드브라운 + 클리닉",
+        desc: "골드브라운 컬러에 S컬·C컬을 조합해 자연스럽게 흐르는 웨이브를 완성한 스타일입니다. 클리닉 케어로 부드러운 결을 유지합니다.",
+        tags: ["#골드브라운", "#S컬펌", "#박준성실장", "#원주열펌"],
+      },
+      {
+        img: 'style-27.jpg',
+        title: "[박준성] 레이어드컷 + C컬 + 클리닉",
+        desc: "블루블랙 컬러에 매직셋팅 C컬과 레이어드컷을 맞춰 차분하면서도 움직임 있는 긴머리를 완성한 스타일입니다.",
+        tags: ["#블루블랙", "#C컬펌", "#매직셋팅", "#박준성실장"],
+      },
+      {
+        img: 'style-28.jpg',
+        title: "[박준성] S컬 + 모발클리닉 + 다크레드브라운",
+        desc: "다크레드브라운 컬러에 디지털펌 S컬과 모발 클리닉을 더해 부드럽고 분위기 있는 웨이브를 만든 스타일입니다.",
+        tags: ["#다크레드브라운", "#S컬펌", "#모발클리닉", "#박준성실장"],
+      },
+      {
+        img: 'style-29.jpg',
+        title: "[정현] 시스루 쉐도우펌 & 다운펌",
+        desc: "앞머리를 가볍게 비워 이마를 살리고 쉐도우펌으로 부드러운 볼륨을 준 남성 스타일입니다. 옆머리 다운펌까지 함께해 깔끔한 실루엣이 유지됩니다.",
+        tags: ["#쉐도우펌", "#다운펌", "#정현디자이너", "#남자머리"],
+      },
+      {
+        img: 'style-30.jpg',
+        title: "[정현] 히피펌 & 미디움레이어드컷",
+        desc: "미디움 기장에 히피펌(젤리펌)으로 탱글한 컬을 넣고 레이어드컷으로 가볍게 정리한 스타일입니다. 자연스러운 컬감이 개성 있는 분위기를 만듭니다.",
+        tags: ["#히피펌", "#젤리펌", "#레이어드컷", "#정현디자이너"],
+      },
+      {
+        img: 'style-31.jpg',
+        title: "[정현] 가일컷 · 다운펌",
+        desc: "짧고 깔끔한 가일컷에 다운펌을 더해 부스스한 옆머리까지 단정하게 정리한 남성 스타일입니다. 손질이 편하고 깔끔한 인상을 줍니다.",
+        tags: ["#가일컷", "#다운펌", "#남자머리", "#정현디자이너"],
+      },
+      {
+        img: 'style-32.jpg',
+        title: "[정현] 매트브라운 & 미디움레이어드 · C컬펌",
+        desc: "미디움 기장에 레이어드컷과 C컬펌으로 부드러운 라인을 만들고 매트브라운 컬러로 차분하게 마무리한 스타일입니다.",
+        tags: ["#매트브라운", "#C컬펌", "#미디움레이어드", "#정현디자이너"],
+      },
+      {
+        img: 'style-33.jpg',
+        title: "[정현] 애즈펌 & 다운펌",
+        desc: "애즈펌으로 앞머리에 자연스러운 볼륨을 주고 옆머리 다운펌으로 깔끔하게 정리한 남성 스타일입니다. 댄디컷과 함께 편하게 연출됩니다.",
+        tags: ["#애즈펌", "#다운펌", "#댄디컷", "#정현디자이너"],
+      },
+      {
+        img: 'style-34.jpg',
+        title: "[정현] 쉐도우펌 & 다운펌",
+        desc: "결이 살아 있는 쉐도우펌과 깔끔한 다운펌으로 부드러운 질감의 남성 스타일을 완성했습니다. 다크브라운 컬러가 한층 차분한 인상을 줍니다.",
+        tags: ["#쉐도우펌", "#다운펌", "#다크브라운", "#정현디자이너"],
+      },
+      {
+        img: 'style-35.jpg',
+        title: "[정현] 단발레이어드 & 빈티지펌",
+        desc: "단발 기장에 레이어드컷으로 층을 넣고 히피·빈티지펌으로 탱글한 컬을 살린 스타일입니다. 개성 있으면서도 손질이 편한 단발 웨이브입니다.",
+        tags: ["#단발펌", "#빈티지펌", "#히피펌", "#정현디자이너"],
       }
     ];
 
@@ -1568,25 +2516,105 @@
       document.getElementById('styleModal').classList.remove('open');
     }
 
-    document.querySelectorAll('.tab-btn:not(.style-filter)').forEach(btn => {
+    document.querySelectorAll('.tab-btn:not(.style-filter):not(.review-filter)').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn:not(.style-filter)').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-btn:not(.style-filter):not(.review-filter)').forEach(b => b.classList.remove('active'));
         document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
         btn.classList.add('active');
         document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
       });
     });
 
+    const STYLE_LIMIT = 12;
+    let styleFilter = 'all';
+    let styleExpanded = false;
+
+    function applyStyleView() {
+      const cards = [...document.querySelectorAll('#styleGrid .style-item')];
+      let shown = 0;
+      cards.forEach(card => {
+        const match = (styleFilter === 'all' || card.dataset.designer === styleFilter);
+        let visible = match;
+        if (match) {
+          if (styleFilter === 'all' && !styleExpanded) {
+            visible = shown < STYLE_LIMIT;
+          }
+          if (visible) shown += 1;
+        }
+        card.style.display = visible ? 'flex' : 'none';
+      });
+      const wrap = document.getElementById('styleMoreWrap');
+      const btn = document.getElementById('styleMoreBtn');
+      const total = cards.length;
+      if (styleFilter === 'all' && !styleExpanded) {
+        wrap.style.display = 'block';
+        btn.textContent = '스타일 더 보기 (전체 ' + total + '장 · 나머지 ' + (total - STYLE_LIMIT) + '장 보기)';
+      } else {
+        wrap.style.display = 'none';
+      }
+    }
+
     document.querySelectorAll('.style-filter').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.style-filter').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        const target = btn.dataset.designer;
-        document.querySelectorAll('#styleGrid .style-item').forEach(card => {
-          card.style.display = (target === 'all' || card.dataset.designer === target) ? 'flex' : 'none';
-        });
+        styleFilter = btn.dataset.designer;
+        styleExpanded = false;
+        applyStyleView();
       });
     });
+
+    document.getElementById('styleMoreBtn').addEventListener('click', () => {
+      styleExpanded = true;
+      applyStyleView();
+    });
+
+    const REVIEW_LIMIT = 6;
+    let reviewFilter = 'all';
+    let reviewExpanded = false;
+
+    function applyReviewView() {
+      const cards = [...document.querySelectorAll('#reviewGrid .review-card')];
+      let shown = 0;
+      cards.forEach(card => {
+        const match = (reviewFilter === 'all' || card.dataset.reviewer === reviewFilter);
+        let visible = match;
+        if (match) {
+          if (reviewFilter === 'all' && !reviewExpanded) {
+            visible = shown < REVIEW_LIMIT;
+          }
+          if (visible) shown += 1;
+        }
+        card.style.display = visible ? 'flex' : 'none';
+      });
+      const wrap = document.getElementById('reviewMoreWrap');
+      const btn = document.getElementById('reviewMoreBtn');
+      const total = cards.length;
+      if (reviewFilter === 'all' && !reviewExpanded) {
+        wrap.style.display = 'block';
+        btn.textContent = '리뷰 더 보기 (전체 ' + total + '건 · 나머지 ' + (total - REVIEW_LIMIT) + '건 보기)';
+      } else {
+        wrap.style.display = 'none';
+      }
+    }
+
+    document.querySelectorAll('.review-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.review-filter').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        reviewFilter = btn.dataset.reviewer;
+        reviewExpanded = false;
+        applyReviewView();
+      });
+    });
+
+    document.getElementById('reviewMoreBtn').addEventListener('click', () => {
+      reviewExpanded = true;
+      applyReviewView();
+    });
+
+    applyStyleView();
+    applyReviewView();
 
     function toggleFaq(btn) {
       btn.closest('.faq-item').classList.toggle('open');
